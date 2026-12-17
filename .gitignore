@@ -26,3 +26,6 @@ rustc-ice-*.txt
 # 本地运行时生成的文件
 *.log
 *.bak
+
+# 发布产物只走 Releases，不进仓库
+/dist/

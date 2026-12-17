@@ -27,7 +27,7 @@ Windows 未提供原生的充电阈值设置，笔记本长期插电时电池会
 
 ## 安装与使用
 
-1. 运行 `dist/X5SP4NAG-Charge-Limit.exe`，托盘区域会出现一个电池图标。
+1. 从 [Releases](https://github.com/Xitonger/X5SP4NAG-Charge-Limit/releases) 下载最新版 `X5SP4NAG-Charge-Limit.exe` 并运行，托盘区域会出现一个电池图标。
 2. 右键图标选择充电上限，当前生效值前会显示勾选。
 3. 左键单击图标可查看当前状态。
 4. 如需跨重启保持上限，请在菜单中勾选“开机自动启动”。
